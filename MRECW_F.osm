@@ -1,0 +1,1565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.0.1 (2703684 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <bounds minlat="17.5620830" minlon="78.4432470" maxlat="17.5629600" maxlon="78.4443810"/>
+ <node id="2780909660" visible="true" version="6" changeset="146899509" timestamp="2024-01-31T11:11:32Z" user="mansoorkhankhan" uid="19574799" lat="17.5618516" lon="78.4434082"/>
+ <node id="2780909661" visible="true" version="6" changeset="87747690" timestamp="2020-07-09T07:22:54Z" user="VLD142" uid="10769058" lat="17.5620784" lon="78.4421954"/>
+ <node id="2780909662" visible="true" version="3" changeset="39307536" timestamp="2016-05-14T09:40:19Z" user="kharsha93" uid="3813444" lat="17.5629383" lon="78.4435879"/>
+ <node id="2780909665" visible="true" version="4" changeset="65123239" timestamp="2018-12-03T12:24:47Z" user="Akash Kumar burman" uid="2662203" lat="17.5685677" lon="78.4442752"/>
+ <node id="3612027595" visible="true" version="2" changeset="32154216" timestamp="2015-06-23T07:04:36Z" user="Rahuldhanraj" uid="2949569" lat="17.5621945" lon="78.4438693"/>
+ <node id="3612027598" visible="true" version="2" changeset="32154216" timestamp="2015-06-23T07:04:36Z" user="Rahuldhanraj" uid="2949569" lat="17.5622125" lon="78.4436483"/>
+ <node id="3612027710" visible="true" version="2" changeset="32154216" timestamp="2015-06-23T07:04:36Z" user="Rahuldhanraj" uid="2949569" lat="17.5629290" lon="78.4439351"/>
+ <node id="3612027713" visible="true" version="2" changeset="32154216" timestamp="2015-06-23T07:04:36Z" user="Rahuldhanraj" uid="2949569" lat="17.5629470" lon="78.4437140"/>
+ <node id="3612222589" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:16Z" user="Rahuldhanraj" uid="2949569" lat="17.5620624" lon="78.4433254"/>
+ <node id="3612222590" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:16Z" user="Rahuldhanraj" uid="2949569" lat="17.5620630" lon="78.4432331"/>
+ <node id="3612222696" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:16Z" user="Rahuldhanraj" uid="2949569" lat="17.5620996" lon="78.4433257"/>
+ <node id="3612222697" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:17Z" user="Rahuldhanraj" uid="2949569" lat="17.5621002" lon="78.4432334"/>
+ <node id="3612222718" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:17Z" user="Rahuldhanraj" uid="2949569" lat="17.5621815" lon="78.4432374"/>
+ <node id="3612222720" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:17Z" user="Rahuldhanraj" uid="2949569" lat="17.5621834" lon="78.4433298"/>
+ <node id="3612222729" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:17Z" user="Rahuldhanraj" uid="2949569" lat="17.5622212" lon="78.4432365"/>
+ <node id="3612222732" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:17Z" user="Rahuldhanraj" uid="2949569" lat="17.5622231" lon="78.4433288"/>
+ <node id="3612222755" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:18Z" user="Rahuldhanraj" uid="2949569" lat="17.5622981" lon="78.4432372"/>
+ <node id="3612222756" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:18Z" user="Rahuldhanraj" uid="2949569" lat="17.5623006" lon="78.4433329"/>
+ <node id="3612222764" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:18Z" user="Rahuldhanraj" uid="2949569" lat="17.5623344" lon="78.4432361"/>
+ <node id="3612222766" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:18Z" user="Rahuldhanraj" uid="2949569" lat="17.5623370" lon="78.4433318"/>
+ <node id="3618944941" visible="true" version="2" changeset="39464657" timestamp="2016-05-21T07:05:59Z" user="Apreethi" uid="2900372" lat="17.5612403" lon="78.4436494"/>
+ <node id="3618945399" visible="true" version="2" changeset="39464657" timestamp="2016-05-21T07:06:00Z" user="Apreethi" uid="2900372" lat="17.5620877" lon="78.4438211"/>
+ <node id="3664722378" visible="true" version="3" changeset="146899509" timestamp="2024-01-31T11:11:32Z" user="mansoorkhankhan" uid="19574799" lat="17.5618157" lon="78.4437680"/>
+ <node id="4180194142" visible="true" version="4" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5620010" lon="78.4449053"/>
+ <node id="4180194152" visible="true" version="3" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5621725" lon="78.4439370"/>
+ <node id="4180194893" visible="true" version="4" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5632121" lon="78.4439421"/>
+ <node id="4180194971" visible="true" version="3" changeset="83507488" timestamp="2020-04-14T05:15:22Z" user="Neena2309" uid="4785024" lat="17.5653639" lon="78.4437283"/>
+ <node id="4180195575" visible="true" version="6" changeset="87656424" timestamp="2020-07-07T12:52:17Z" user="VLD110" uid="9153383" lat="17.5673429" lon="78.4440472"/>
+ <node id="4180195586" visible="true" version="3" changeset="39463936" timestamp="2016-05-21T06:02:47Z" user="Apreethi" uid="2900372" lat="17.5676294" lon="78.4441055"/>
+ <node id="4185045052" visible="true" version="2" changeset="39307536" timestamp="2016-05-14T09:40:20Z" user="kharsha93" uid="3813444" lat="17.5663201" lon="78.4438616"/>
+ <node id="4283645380" visible="true" version="1" changeset="40491894" timestamp="2016-07-05T06:03:58Z" user="sathishshetty" uid="2913195" lat="17.5621359" lon="78.4426988"/>
+ <node id="4283645381" visible="true" version="1" changeset="40491894" timestamp="2016-07-05T06:03:58Z" user="sathishshetty" uid="2913195" lat="17.5621384" lon="78.4426442"/>
+ <node id="4283645382" visible="true" version="2" changeset="49823771" timestamp="2017-06-25T21:58:06Z" user="Arif Khan11" uid="4659336" lat="17.5621389" lon="78.4435149"/>
+ <node id="4283645384" visible="true" version="4" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5634863" lon="78.4436169"/>
+ <node id="4936178821" visible="true" version="2" changeset="87334591" timestamp="2020-06-30T08:23:05Z" user="VLD144" uid="10797443" lat="17.5632386" lon="78.4436125"/>
+ <node id="6599530777" visible="true" version="3" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6352930" lon="78.3877802"/>
+ <node id="6636591789" visible="true" version="2" changeset="72500086" timestamp="2019-07-22T06:18:58Z" user="Heinz_V" uid="91490" lat="17.5602496" lon="78.4941443"/>
+ <node id="7244059237" visible="true" version="2" changeset="83507488" timestamp="2020-04-14T05:15:22Z" user="Neena2309" uid="4785024" lat="17.5648904" lon="78.4436744"/>
+ <node id="7244061150" visible="true" version="3" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5618700" lon="78.4455373"/>
+ <node id="7400469180" visible="true" version="1" changeset="83507488" timestamp="2020-04-14T05:15:22Z" user="Neena2309" uid="4785024" lat="17.5646421" lon="78.4436552"/>
+ <node id="7601778296" visible="true" version="2" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5674259" lon="78.4440657"/>
+ <node id="7668957960" visible="true" version="2" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5617942" lon="78.4458914"/>
+ <node id="7668957963" visible="true" version="2" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5618878" lon="78.4454213"/>
+ <node id="7691603839" visible="true" version="1" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5649360" lon="78.4436781"/>
+ <node id="7691603840" visible="true" version="2" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5632195" lon="78.4438893"/>
+ <node id="7691603841" visible="true" version="2" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5631256" lon="78.4439981"/>
+ <node id="7691603842" visible="true" version="2" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5631665" lon="78.4440009"/>
+ <node id="7691603843" visible="true" version="1" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5622005" lon="78.4439287"/>
+ <node id="7691603844" visible="true" version="1" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5621310" lon="78.4440171"/>
+ <node id="7691603845" visible="true" version="1" changeset="87653535" timestamp="2020-07-07T11:54:32Z" user="VLD110" uid="9153383" lat="17.5621415" lon="78.4439637"/>
+ <node id="7691771707" visible="true" version="1" changeset="87656424" timestamp="2020-07-07T12:52:17Z" user="VLD110" uid="9153383" lat="17.5660760" lon="78.4438276"/>
+ <node id="7691771711" visible="true" version="1" changeset="87656424" timestamp="2020-07-07T12:52:17Z" user="VLD110" uid="9153383" lat="17.5636235" lon="78.4436214"/>
+ <node id="7691771714" visible="true" version="1" changeset="87656424" timestamp="2020-07-07T12:52:17Z" user="VLD110" uid="9153383" lat="17.5632823" lon="78.4436133"/>
+ <node id="7691771715" visible="true" version="1" changeset="87656424" timestamp="2020-07-07T12:52:17Z" user="VLD110" uid="9153383" lat="17.5638751" lon="78.4436338"/>
+ <node id="7691903936" visible="true" version="1" changeset="87659635" timestamp="2020-07-07T14:02:35Z" user="VLD110" uid="9153383" lat="17.5640901" lon="78.4436398"/>
+ <node id="7698509316" visible="true" version="1" changeset="87747690" timestamp="2020-07-09T07:22:54Z" user="VLD142" uid="10769058" lat="17.5621423" lon="78.4422388"/>
+ <node id="7698509317" visible="true" version="1" changeset="87747690" timestamp="2020-07-09T07:22:54Z" user="VLD142" uid="10769058" lat="17.5621548" lon="78.4423011"/>
+ <node id="11219319579" visible="true" version="1" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5632344" lon="78.4436740">
+  <tag k="access" v="private"/>
+  <tag k="barrier" v="gate"/>
+ </node>
+ <node id="11219319586" visible="true" version="1" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866" lat="17.5631957" lon="78.4439808"/>
+ <node id="11251500779" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354434" lon="78.3878533"/>
+ <node id="11251500780" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6357239" lon="78.3879896"/>
+ <node id="11251500781" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6357381" lon="78.3880336"/>
+ <node id="11251500782" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6360230" lon="78.3889193"/>
+ <node id="11251500783" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6360325" lon="78.3894493"/>
+ <node id="11251500784" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6360337" lon="78.3895165"/>
+ <node id="11251500785" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6358991" lon="78.3907491"/>
+ <node id="11251500786" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6358777" lon="78.3909454"/>
+ <node id="11251500787" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354920" lon="78.3922970"/>
+ <node id="11251500788" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354596" lon="78.3924146"/>
+ <node id="11251500789" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354457" lon="78.3924654"/>
+ <node id="11251500790" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6352546" lon="78.3931666"/>
+ <node id="11251500791" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6350388" lon="78.3937625"/>
+ <node id="11251500792" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6349954" lon="78.3938824"/>
+ <node id="11251500793" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6348855" lon="78.3945173"/>
+ <node id="11251500794" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6347143" lon="78.3944238"/>
+ <node id="11251500795" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6346339" lon="78.3952907"/>
+ <node id="11251500796" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6350525" lon="78.3965907"/>
+ <node id="11251500797" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6350697" lon="78.3966442"/>
+ <node id="11251500798" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6351447" lon="78.3968774"/>
+ <node id="11251500799" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6353136" lon="78.3974090"/>
+ <node id="11251500800" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6353659" lon="78.3975579"/>
+ <node id="11251500801" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6353909" lon="78.3976292"/>
+ <node id="11251500802" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354214" lon="78.3977643"/>
+ <node id="11251500803" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354618" lon="78.3978849"/>
+ <node id="11251500804" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355186" lon="78.3979930"/>
+ <node id="11251500805" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355646" lon="78.3980807"/>
+ <node id="11251500806" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354646" lon="78.3983944"/>
+ <node id="11251500807" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6359107" lon="78.3987225"/>
+ <node id="11251500808" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6356635" lon="78.3992944"/>
+ <node id="11251500809" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354951" lon="78.3997249"/>
+ <node id="11251500810" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354816" lon="78.4000894"/>
+ <node id="11251500811" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354834" lon="78.4001483"/>
+ <node id="11251500812" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354819" lon="78.4002039"/>
+ <node id="11251500813" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355094" lon="78.4004756"/>
+ <node id="11251500814" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355033" lon="78.4005427"/>
+ <node id="11251500815" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354800" lon="78.4008044"/>
+ <node id="11251500816" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354365" lon="78.4011272"/>
+ <node id="11251500817" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354282" lon="78.4013016"/>
+ <node id="11251500818" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354257" lon="78.4013542"/>
+ <node id="11251500819" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354417" lon="78.4014039"/>
+ <node id="11251500820" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354781" lon="78.4015169"/>
+ <node id="11251500821" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354869" lon="78.4015569"/>
+ <node id="11251500822" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355086" lon="78.4016539"/>
+ <node id="11251500823" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355615" lon="78.4018964"/>
+ <node id="11251500824" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6358967" lon="78.4021485"/>
+ <node id="11251500825" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6359535" lon="78.4021912"/>
+ <node id="11251500826" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6358608" lon="78.4024906"/>
+ <node id="11251500827" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6362414" lon="78.4028539"/>
+ <node id="11251500828" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6363544" lon="78.4028685"/>
+ <node id="11251500829" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6365503" lon="78.4028938"/>
+ <node id="11251500830" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6367029" lon="78.4028860"/>
+ <node id="11251500831" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6366864" lon="78.4029537"/>
+ <node id="11251500832" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6366216" lon="78.4032202"/>
+ <node id="11251500833" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6366891" lon="78.4032543"/>
+ <node id="11251500834" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6367600" lon="78.4032901"/>
+ <node id="11251500835" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6367773" lon="78.4033662"/>
+ <node id="11251500836" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6369321" lon="78.4040134"/>
+ <node id="11251500837" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6370588" lon="78.4045578"/>
+ <node id="11251500838" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6370916" lon="78.4046987"/>
+ <node id="11251500839" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6371040" lon="78.4047516"/>
+ <node id="11251500840" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6373383" lon="78.4048478"/>
+ <node id="11251500841" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6373784" lon="78.4049409"/>
+ <node id="11251500842" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6374914" lon="78.4052041"/>
+ <node id="11251500843" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6376367" lon="78.4053599"/>
+ <node id="11251500844" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6375466" lon="78.4056141"/>
+ <node id="11251500845" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6375046" lon="78.4057324"/>
+ <node id="11251500846" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6374733" lon="78.4058206"/>
+ <node id="11251500847" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6375107" lon="78.4058289"/>
+ <node id="11251500848" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6375271" lon="78.4058552"/>
+ <node id="11251500849" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6375966" lon="78.4059671"/>
+ <node id="11251500850" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6376430" lon="78.4060417"/>
+ <node id="11251500851" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6376490" lon="78.4061221"/>
+ <node id="11251500852" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6376634" lon="78.4062129"/>
+ <node id="11251500853" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6376907" lon="78.4063847"/>
+ <node id="11251500854" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6377132" lon="78.4064960"/>
+ <node id="11251500855" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6377481" lon="78.4066691"/>
+ <node id="11251500856" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6379520" lon="78.4069643"/>
+ <node id="11251500857" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380137" lon="78.4070536"/>
+ <node id="11251500858" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380218" lon="78.4071419"/>
+ <node id="11251500859" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380317" lon="78.4072501"/>
+ <node id="11251500860" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380437" lon="78.4073806"/>
+ <node id="11251500861" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380759" lon="78.4075241"/>
+ <node id="11251500862" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380882" lon="78.4075791"/>
+ <node id="11251500863" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6379886" lon="78.4076571"/>
+ <node id="11251500864" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6379493" lon="78.4076879"/>
+ <node id="11251500865" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380230" lon="78.4077920"/>
+ <node id="11251500866" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6380818" lon="78.4081552"/>
+ <node id="11251500867" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381077" lon="78.4082424"/>
+ <node id="11251500868" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6382239" lon="78.4086334"/>
+ <node id="11251500869" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381549" lon="78.4088693"/>
+ <node id="11251500870" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381585" lon="78.4089590"/>
+ <node id="11251500871" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381622" lon="78.4090514"/>
+ <node id="11251500872" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381814" lon="78.4095262"/>
+ <node id="11251500873" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6386831" lon="78.4095247"/>
+ <node id="11251500874" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6389211" lon="78.4095240"/>
+ <node id="11251500875" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6390278" lon="78.4099145"/>
+ <node id="11251500876" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6392613" lon="78.4107689"/>
+ <node id="11251500877" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6394931" lon="78.4108951"/>
+ <node id="11251500878" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6395454" lon="78.4109236"/>
+ <node id="11251500879" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6396170" lon="78.4109625"/>
+ <node id="11251500880" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6396038" lon="78.4114840"/>
+ <node id="11251500881" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6396002" lon="78.4116238"/>
+ <node id="11251500882" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6393876" lon="78.4120830"/>
+ <node id="11251500883" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6382699" lon="78.4123682"/>
+ <node id="11251500884" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6379440" lon="78.4121443"/>
+ <node id="11251500885" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6368184" lon="78.4113920"/>
+ <node id="11251500886" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6363265" lon="78.4111297"/>
+ <node id="11251500887" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6362478" lon="78.4110803"/>
+ <node id="11251500888" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6360063" lon="78.4109091"/>
+ <node id="11251500889" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6358931" lon="78.4109265"/>
+ <node id="11251500890" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6355587" lon="78.4109464"/>
+ <node id="11251500891" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354500" lon="78.4109529"/>
+ <node id="11251500892" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354414" lon="78.4101872"/>
+ <node id="11251500893" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354264" lon="78.4100381"/>
+ <node id="11251500894" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6352742" lon="78.4100373"/>
+ <node id="11251500895" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6348411" lon="78.4099553"/>
+ <node id="11251500896" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6345368" lon="78.4098978"/>
+ <node id="11251500897" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343576" lon="78.4098836"/>
+ <node id="11251500898" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342619" lon="78.4098041"/>
+ <node id="11251500899" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6341570" lon="78.4096892"/>
+ <node id="11251500900" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6339108" lon="78.4094194"/>
+ <node id="11251500901" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6336672" lon="78.4087101"/>
+ <node id="11251500902" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335148" lon="78.4082926"/>
+ <node id="11251500903" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335824" lon="78.4077716"/>
+ <node id="11251500904" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335929" lon="78.4076452"/>
+ <node id="11251500905" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335346" lon="78.4074867"/>
+ <node id="11251500906" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342523" lon="78.4075407"/>
+ <node id="11251500907" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342725" lon="78.4074057"/>
+ <node id="11251500908" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343803" lon="78.4069226"/>
+ <node id="11251500909" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343929" lon="78.4067923"/>
+ <node id="11251500910" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342671" lon="78.4067292"/>
+ <node id="11251500911" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6341199" lon="78.4066760"/>
+ <node id="11251500912" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6339841" lon="78.4066112"/>
+ <node id="11251500913" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6338681" lon="78.4065480"/>
+ <node id="11251500914" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335110" lon="78.4064356"/>
+ <node id="11251500915" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6334030" lon="78.4064012"/>
+ <node id="11251500916" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6332900" lon="78.4064213"/>
+ <node id="11251500917" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6332025" lon="78.4064321"/>
+ <node id="11251500918" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6329760" lon="78.4064287"/>
+ <node id="11251500919" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6329245" lon="78.4061983"/>
+ <node id="11251500920" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6328866" lon="78.4060689"/>
+ <node id="11251500921" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6327889" lon="78.4060738"/>
+ <node id="11251500922" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6326521" lon="78.4060617"/>
+ <node id="11251500923" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6325229" lon="78.4060499"/>
+ <node id="11251500924" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6322632" lon="78.4060263"/>
+ <node id="11251500925" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6321862" lon="78.4059402"/>
+ <node id="11251500926" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6321615" lon="78.4054489"/>
+ <node id="11251500927" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6314708" lon="78.4054163"/>
+ <node id="11251500928" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6312940" lon="78.4054080"/>
+ <node id="11251500929" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6314018" lon="78.4048180"/>
+ <node id="11251500930" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6310520" lon="78.4046949"/>
+ <node id="11251500931" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6307753" lon="78.4046852"/>
+ <node id="11251500932" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6306407" lon="78.4046081"/>
+ <node id="11251500933" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6305358" lon="78.4045214"/>
+ <node id="11251500934" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6304372" lon="78.4045236"/>
+ <node id="11251500935" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6302155" lon="78.4045207"/>
+ <node id="11251500936" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6292121" lon="78.4047856"/>
+ <node id="11251500937" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6289529" lon="78.4048540"/>
+ <node id="11251500938" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288487" lon="78.4048657"/>
+ <node id="11251500939" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288382" lon="78.4050479"/>
+ <node id="11251500940" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287821" lon="78.4060539"/>
+ <node id="11251500941" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287852" lon="78.4062095"/>
+ <node id="11251500942" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288077" lon="78.4063308"/>
+ <node id="11251500943" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288145" lon="78.4064245"/>
+ <node id="11251500944" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288458" lon="78.4068574"/>
+ <node id="11251500945" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288625" lon="78.4069365"/>
+ <node id="11251500946" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6288413" lon="78.4070868"/>
+ <node id="11251500947" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287873" lon="78.4074777"/>
+ <node id="11251500948" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287724" lon="78.4075791"/>
+ <node id="11251500949" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287561" lon="78.4076634"/>
+ <node id="11251500950" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6286881" lon="78.4080157"/>
+ <node id="11251500951" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6286651" lon="78.4081094"/>
+ <node id="11251500952" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6286887" lon="78.4082074"/>
+ <node id="11251500953" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287157" lon="78.4083617"/>
+ <node id="11251500954" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6287663" lon="78.4084652"/>
+ <node id="11251500955" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6284864" lon="78.4085498"/>
+ <node id="11251500956" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6284337" lon="78.4085605"/>
+ <node id="11251500957" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6275223" lon="78.4087466"/>
+ <node id="11251500958" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6262042" lon="78.4088848"/>
+ <node id="11251500959" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6262098" lon="78.4090242"/>
+ <node id="11251500960" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6262746" lon="78.4094053"/>
+ <node id="11251500961" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6262956" lon="78.4095285"/>
+ <node id="11251500962" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6263352" lon="78.4101636"/>
+ <node id="11251500963" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6263343" lon="78.4103236"/>
+ <node id="11251500964" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6263557" lon="78.4104147"/>
+ <node id="11251500965" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6265307" lon="78.4108085"/>
+ <node id="11251500966" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6265738" lon="78.4111305"/>
+ <node id="11251500967" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6264548" lon="78.4117930"/>
+ <node id="11251500968" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6264126" lon="78.4123483"/>
+ <node id="11251500969" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6263028" lon="78.4127532"/>
+ <node id="11251500970" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6261905" lon="78.4133457"/>
+ <node id="11251500971" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6261918" lon="78.4134512"/>
+ <node id="11251500972" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6263219" lon="78.4134869"/>
+ <node id="11251500973" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6266533" lon="78.4135711"/>
+ <node id="11251500974" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6267995" lon="78.4139818"/>
+ <node id="11251500975" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6268335" lon="78.4139828"/>
+ <node id="11251500976" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6274674" lon="78.4140012"/>
+ <node id="11251500977" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6274685" lon="78.4141733"/>
+ <node id="11251500978" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6276227" lon="78.4142097"/>
+ <node id="11251500979" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6281171" lon="78.4143738"/>
+ <node id="11251500980" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6282100" lon="78.4143937"/>
+ <node id="11251500981" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6283358" lon="78.4143818"/>
+ <node id="11251500982" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6286389" lon="78.4143251"/>
+ <node id="11251500983" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6291763" lon="78.4143028"/>
+ <node id="11251500984" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6293364" lon="78.4143033"/>
+ <node id="11251500985" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6294807" lon="78.4142885"/>
+ <node id="11251500986" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6298158" lon="78.4143083"/>
+ <node id="11251500987" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6299282" lon="78.4142695"/>
+ <node id="11251500988" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6300233" lon="78.4142315"/>
+ <node id="11251500989" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6300185" lon="78.4141498"/>
+ <node id="11251500990" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6300318" lon="78.4137639"/>
+ <node id="11251500991" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6312086" lon="78.4135087"/>
+ <node id="11251500992" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6313703" lon="78.4143934"/>
+ <node id="11251500993" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6313904" lon="78.4145309"/>
+ <node id="11251500994" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6315291" lon="78.4145317"/>
+ <node id="11251500995" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6316601" lon="78.4145411"/>
+ <node id="11251500996" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6322032" lon="78.4145798"/>
+ <node id="11251500997" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6324860" lon="78.4145234"/>
+ <node id="11251500998" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6325237" lon="78.4145159"/>
+ <node id="11251500999" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6328217" lon="78.4142897"/>
+ <node id="11251501000" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6328572" lon="78.4139392"/>
+ <node id="11251501001" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6328088" lon="78.4134287"/>
+ <node id="11251501002" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6334416" lon="78.4133572"/>
+ <node id="11251501003" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6334860" lon="78.4133521"/>
+ <node id="11251501004" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335178" lon="78.4131548"/>
+ <node id="11251501005" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6337994" lon="78.4131335"/>
+ <node id="11251501006" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6339103" lon="78.4131634"/>
+ <node id="11251501007" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6339670" lon="78.4131786"/>
+ <node id="11251501008" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6340715" lon="78.4131835"/>
+ <node id="11251501009" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6341393" lon="78.4131861"/>
+ <node id="11251501010" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342260" lon="78.4131894"/>
+ <node id="11251501011" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343906" lon="78.4131957"/>
+ <node id="11251501012" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6345639" lon="78.4131938"/>
+ <node id="11251501013" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6346258" lon="78.4131980"/>
+ <node id="11251501014" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6346210" lon="78.4132738"/>
+ <node id="11251501015" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6345098" lon="78.4138078"/>
+ <node id="11251501016" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6344141" lon="78.4142677"/>
+ <node id="11251501017" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6344197" lon="78.4145599"/>
+ <node id="11251501018" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6344811" lon="78.4149819"/>
+ <node id="11251501019" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6345208" lon="78.4152544"/>
+ <node id="11251501020" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6345191" lon="78.4156841"/>
+ <node id="11251501021" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6345373" lon="78.4160541"/>
+ <node id="11251501022" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6344782" lon="78.4162921"/>
+ <node id="11251501023" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6344086" lon="78.4165724"/>
+ <node id="11251501024" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6344024" lon="78.4165976"/>
+ <node id="11251501025" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343369" lon="78.4167813"/>
+ <node id="11251501026" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343201" lon="78.4168283"/>
+ <node id="11251501027" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6343031" lon="78.4168760"/>
+ <node id="11251501028" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342789" lon="78.4170660"/>
+ <node id="11251501029" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342705" lon="78.4172253"/>
+ <node id="11251501030" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6342531" lon="78.4175557"/>
+ <node id="11251501031" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6341903" lon="78.4179618"/>
+ <node id="11251501032" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6341482" lon="78.4182341"/>
+ <node id="11251501033" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6341265" lon="78.4183746"/>
+ <node id="11251501034" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6338171" lon="78.4185438"/>
+ <node id="11251501035" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6336319" lon="78.4186451"/>
+ <node id="11251501036" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335902" lon="78.4187714"/>
+ <node id="11251501037" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335459" lon="78.4187654"/>
+ <node id="11251501038" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6335091" lon="78.4187605"/>
+ <node id="11251501039" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6334554" lon="78.4187704"/>
+ <node id="11251501040" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6332247" lon="78.4188128"/>
+ <node id="11251501041" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6325493" lon="78.4189369"/>
+ <node id="11251501042" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6322712" lon="78.4190163"/>
+ <node id="11251501043" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6317306" lon="78.4191943"/>
+ <node id="11251501044" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6311385" lon="78.4194480"/>
+ <node id="11251501045" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6305645" lon="78.4196995"/>
+ <node id="11251501046" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6300923" lon="78.4198838"/>
+ <node id="11251501047" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6290844" lon="78.4202773"/>
+ <node id="11251501048" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6285085" lon="78.4204913"/>
+ <node id="11251501049" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6278244" lon="78.4207454"/>
+ <node id="11251501050" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6265130" lon="78.4213321"/>
+ <node id="11251501051" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6269918" lon="78.4213728"/>
+ <node id="11251501052" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6277401" lon="78.4214351"/>
+ <node id="11251501053" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6285085" lon="78.4214991"/>
+ <node id="11251501054" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6286555" lon="78.4215113"/>
+ <node id="11251501055" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6296040" lon="78.4215927"/>
+ <node id="11251501056" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6311507" lon="78.4216771"/>
+ <node id="11251501057" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6312671" lon="78.4216835"/>
+ <node id="11251501058" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6316285" lon="78.4216977"/>
+ <node id="11251501059" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6317134" lon="78.4217011"/>
+ <node id="11251501060" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6319143" lon="78.4217090"/>
+ <node id="11251501061" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6325279" lon="78.4217333"/>
+ <node id="11251501062" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6346220" lon="78.4219393"/>
+ <node id="11251501063" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6346787" lon="78.4219861"/>
+ <node id="11251501064" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6348960" lon="78.4221502"/>
+ <node id="11251501065" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6349300" lon="78.4221759"/>
+ <node id="11251501066" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6350002" lon="78.4222293"/>
+ <node id="11251501067" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6364114" lon="78.4233041"/>
+ <node id="11251501068" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6369667" lon="78.4237169"/>
+ <node id="11251501069" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6372011" lon="78.4238911"/>
+ <node id="11251501070" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6372972" lon="78.4239630"/>
+ <node id="11251501071" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381163" lon="78.4245762"/>
+ <node id="11251501072" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6381764" lon="78.4246211"/>
+ <node id="11251501073" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6386179" lon="78.4275792"/>
+ <node id="11251501074" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6388087" lon="78.4288006"/>
+ <node id="11251501075" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6388802" lon="78.4292583"/>
+ <node id="11251501076" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6388912" lon="78.4293287"/>
+ <node id="11251501077" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6382534" lon="78.4290965"/>
+ <node id="11251501078" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6374727" lon="78.4288123"/>
+ <node id="11251501079" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6366436" lon="78.4284929"/>
+ <node id="11251501080" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6361611" lon="78.4283070"/>
+ <node id="11251501081" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6354712" lon="78.4281715"/>
+ <node id="11251501082" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6347974" lon="78.4280391"/>
+ <node id="11251501083" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6336402" lon="78.4278392"/>
+ <node id="11251501084" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6330788" lon="78.4277406"/>
+ <node id="11251501085" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6322991" lon="78.4276036"/>
+ <node id="11251501086" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6318886" lon="78.4275514"/>
+ <node id="11251501087" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6309793" lon="78.4275008"/>
+ <node id="11251501088" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6297690" lon="78.4274952"/>
+ <node id="11251501089" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6289302" lon="78.4274211"/>
+ <node id="11251501090" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6285911" lon="78.4273912"/>
+ <node id="11251501091" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6275248" lon="78.4273768"/>
+ <node id="11251501092" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6274715" lon="78.4273833"/>
+ <node id="11251501093" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6264958" lon="78.4275022"/>
+ <node id="11251501094" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6264668" lon="78.4275057"/>
+ <node id="11251501095" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6260533" lon="78.4275875"/>
+ <node id="11251501096" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6256546" lon="78.4276664"/>
+ <node id="11251501097" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6255399" lon="78.4276891"/>
+ <node id="11251501098" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6252551" lon="78.4277236"/>
+ <node id="11251501099" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6248345" lon="78.4277746"/>
+ <node id="11251501100" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6244196" lon="78.4278249"/>
+ <node id="11251501101" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6240220" lon="78.4278731"/>
+ <node id="11251501102" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6236279" lon="78.4279208"/>
+ <node id="11251501103" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6234399" lon="78.4279436"/>
+ <node id="11251501104" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6223997" lon="78.4281364"/>
+ <node id="11251501105" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6221221" lon="78.4281878"/>
+ <node id="11251501106" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6213803" lon="78.4280027"/>
+ <node id="11251501107" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6213363" lon="78.4279917"/>
+ <node id="11251501108" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6210254" lon="78.4279290"/>
+ <node id="11251501109" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6200739" lon="78.4276825"/>
+ <node id="11251501110" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6200249" lon="78.4276705"/>
+ <node id="11251501111" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6191851" lon="78.4274640"/>
+ <node id="11251501112" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6190984" lon="78.4274644"/>
+ <node id="11251501113" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6184656" lon="78.4273433"/>
+ <node id="11251501114" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6184073" lon="78.4273321"/>
+ <node id="11251501115" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6181794" lon="78.4272854"/>
+ <node id="11251501116" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6176920" lon="78.4271991"/>
+ <node id="11251501117" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6176107" lon="78.4273574"/>
+ <node id="11251501118" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6175816" lon="78.4274141"/>
+ <node id="11251501119" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6177166" lon="78.4285865"/>
+ <node id="11251501120" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6177587" lon="78.4289520"/>
+ <node id="11251501121" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6178275" lon="78.4295499"/>
+ <node id="11251501122" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6175936" lon="78.4303011"/>
+ <node id="11251501123" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6174928" lon="78.4306247"/>
+ <node id="11251501124" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6174733" lon="78.4306789"/>
+ <node id="11251501125" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6173456" lon="78.4310336"/>
+ <node id="11251501126" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6172689" lon="78.4315415"/>
+ <node id="11251501127" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6172747" lon="78.4315727"/>
+ <node id="11251501128" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6174840" lon="78.4326965"/>
+ <node id="11251501129" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6172593" lon="78.4336043"/>
+ <node id="11251501130" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6171864" lon="78.4338989"/>
+ <node id="11251501131" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6171680" lon="78.4339737"/>
+ <node id="11251501132" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6172986" lon="78.4340042"/>
+ <node id="11251501133" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6176099" lon="78.4340769"/>
+ <node id="11251501134" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6178036" lon="78.4344780"/>
+ <node id="11251501135" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6181013" lon="78.4350945"/>
+ <node id="11251501136" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6176472" lon="78.4357154"/>
+ <node id="11251501137" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6175459" lon="78.4358539"/>
+ <node id="11251501138" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6175195" lon="78.4358996"/>
+ <node id="11251501139" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6174910" lon="78.4359488"/>
+ <node id="11251501140" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6172369" lon="78.4363880"/>
+ <node id="11251501141" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6170621" lon="78.4367155"/>
+ <node id="11251501142" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6169162" lon="78.4369890"/>
+ <node id="11251501143" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6168549" lon="78.4370808"/>
+ <node id="11251501144" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6162611" lon="78.4378026"/>
+ <node id="11251501145" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6163006" lon="78.4378249"/>
+ <node id="11251501146" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6163894" lon="78.4378743"/>
+ <node id="11251501147" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164889" lon="78.4379259"/>
+ <node id="11251501148" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164451" lon="78.4379994"/>
+ <node id="11251501149" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164173" lon="78.4380461"/>
+ <node id="11251501150" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6162971" lon="78.4380817"/>
+ <node id="11251501151" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6162787" lon="78.4383412"/>
+ <node id="11251501152" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6160800" lon="78.4383808"/>
+ <node id="11251501153" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6160517" lon="78.4387506"/>
+ <node id="11251501154" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6159917" lon="78.4395363"/>
+ <node id="11251501155" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6159570" lon="78.4399910"/>
+ <node id="11251501156" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6159202" lon="78.4404724"/>
+ <node id="11251501157" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6160084" lon="78.4406521"/>
+ <node id="11251501158" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6160720" lon="78.4409624"/>
+ <node id="11251501159" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6161485" lon="78.4413274"/>
+ <node id="11251501160" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6162445" lon="78.4414592"/>
+ <node id="11251501161" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6163693" lon="78.4416304"/>
+ <node id="11251501162" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164357" lon="78.4417216"/>
+ <node id="11251501163" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164363" lon="78.4418825"/>
+ <node id="11251501164" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164379" lon="78.4423168"/>
+ <node id="11251501165" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6165140" lon="78.4426163"/>
+ <node id="11251501166" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6165621" lon="78.4428056"/>
+ <node id="11251501167" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6165925" lon="78.4429081"/>
+ <node id="11251501168" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6164633" lon="78.4429111"/>
+ <node id="11251501169" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6137266" lon="78.4420708"/>
+ <node id="11251501170" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6136687" lon="78.4422248"/>
+ <node id="11251501171" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6133337" lon="78.4432195"/>
+ <node id="11251501172" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6129518" lon="78.4443360"/>
+ <node id="11251501173" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6128475" lon="78.4444284"/>
+ <node id="11251501174" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6127760" lon="78.4444945"/>
+ <node id="11251501175" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6121031" lon="78.4451008"/>
+ <node id="11251501176" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6118005" lon="78.4453734"/>
+ <node id="11251501177" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6114100" lon="78.4457253"/>
+ <node id="11251501178" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6110383" lon="78.4453394"/>
+ <node id="11251501179" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6105238" lon="78.4453149"/>
+ <node id="11251501180" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6094789" lon="78.4452651"/>
+ <node id="11251501181" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6093348" lon="78.4452490"/>
+ <node id="11251501182" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6092926" lon="78.4453808"/>
+ <node id="11251501183" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6085404" lon="78.4468445"/>
+ <node id="11251501184" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6079641" lon="78.4477786"/>
+ <node id="11251501185" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6079023" lon="78.4478352"/>
+ <node id="11251501186" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6078706" lon="78.4478642"/>
+ <node id="11251501187" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6077723" lon="78.4478630"/>
+ <node id="11251501188" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6077426" lon="78.4478657"/>
+ <node id="11251501189" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6071168" lon="78.4479226"/>
+ <node id="11251501190" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6067491" lon="78.4479561"/>
+ <node id="11251501191" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6064507" lon="78.4479832"/>
+ <node id="11251501192" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6062788" lon="78.4479752"/>
+ <node id="11251501193" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6062433" lon="78.4479809"/>
+ <node id="11251501194" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6061374" lon="78.4479981"/>
+ <node id="11251501195" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6052646" lon="78.4480557"/>
+ <node id="11251501196" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6046351" lon="78.4478097"/>
+ <node id="11251501197" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6042352" lon="78.4476535"/>
+ <node id="11251501198" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6041252" lon="78.4476213"/>
+ <node id="11251501199" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6040768" lon="78.4475836"/>
+ <node id="11251501200" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6039483" lon="78.4475574"/>
+ <node id="11251501201" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6019725" lon="78.4472181"/>
+ <node id="11251501202" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6018651" lon="78.4471727"/>
+ <node id="11251501203" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6007972" lon="78.4467213"/>
+ <node id="11251501204" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6006827" lon="78.4466145"/>
+ <node id="11251501205" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6006066" lon="78.4465542"/>
+ <node id="11251501206" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6005800" lon="78.4465331"/>
+ <node id="11251501207" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6004892" lon="78.4464575"/>
+ <node id="11251501208" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.6003748" lon="78.4463325"/>
+ <node id="11251501209" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5984030" lon="78.4441675"/>
+ <node id="11251501210" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5983491" lon="78.4441049"/>
+ <node id="11251501211" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5981962" lon="78.4440780"/>
+ <node id="11251501212" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5970679" lon="78.4436933"/>
+ <node id="11251501213" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5968911" lon="78.4436295"/>
+ <node id="11251501214" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5967013" lon="78.4436088"/>
+ <node id="11251501215" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5965747" lon="78.4435665"/>
+ <node id="11251501216" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5960745" lon="78.4433997"/>
+ <node id="11251501217" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5946030" lon="78.4429088"/>
+ <node id="11251501218" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5944568" lon="78.4428700"/>
+ <node id="11251501219" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5943589" lon="78.4428448"/>
+ <node id="11251501220" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5942795" lon="78.4428244"/>
+ <node id="11251501221" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5934916" lon="78.4426234"/>
+ <node id="11251501222" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5933887" lon="78.4425541"/>
+ <node id="11251501223" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5932356" lon="78.4425152"/>
+ <node id="11251501224" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5927059" lon="78.4423167"/>
+ <node id="11251501225" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5923427" lon="78.4421448"/>
+ <node id="11251501226" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5919817" lon="78.4419738"/>
+ <node id="11251501227" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5918240" lon="78.4418854"/>
+ <node id="11251501228" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5911077" lon="78.4417963"/>
+ <node id="11251501229" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5903113" lon="78.4417003"/>
+ <node id="11251501230" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5902696" lon="78.4416998"/>
+ <node id="11251501231" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5901764" lon="78.4416986"/>
+ <node id="11251501232" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5900541" lon="78.4416846"/>
+ <node id="11251501233" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5895714" lon="78.4415751"/>
+ <node id="11251501234" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5893635" lon="78.4415279"/>
+ <node id="11251501235" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5887468" lon="78.4411430"/>
+ <node id="11251501236" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5885141" lon="78.4409978"/>
+ <node id="11251501237" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5884234" lon="78.4409351"/>
+ <node id="11251501238" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5883142" lon="78.4408657"/>
+ <node id="11251501239" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5880046" lon="78.4403667"/>
+ <node id="11251501240" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5873714" lon="78.4397712"/>
+ <node id="11251501241" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5868320" lon="78.4390964"/>
+ <node id="11251501242" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5864309" lon="78.4382190"/>
+ <node id="11251501243" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5862791" lon="78.4378273"/>
+ <node id="11251501244" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5862023" lon="78.4376654"/>
+ <node id="11251501245" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5861483" lon="78.4375077"/>
+ <node id="11251501246" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5857668" lon="78.4370041"/>
+ <node id="11251501247" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5857447" lon="78.4370627"/>
+ <node id="11251501248" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5857173" lon="78.4371338"/>
+ <node id="11251501249" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5854735" lon="78.4378532"/>
+ <node id="11251501250" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5854455" lon="78.4379633"/>
+ <node id="11251501251" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5853179" lon="78.4384649"/>
+ <node id="11251501252" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5849577" lon="78.4398816"/>
+ <node id="11251501253" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5848329" lon="78.4401821"/>
+ <node id="11251501254" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5843659" lon="78.4413068"/>
+ <node id="11251501255" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5837413" lon="78.4429207"/>
+ <node id="11251501256" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5829028" lon="78.4446062"/>
+ <node id="11251501257" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5823271" lon="78.4457395"/>
+ <node id="11251501258" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5821979" lon="78.4459945"/>
+ <node id="11251501259" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5818202" lon="78.4467399"/>
+ <node id="11251501260" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5811987" lon="78.4460032"/>
+ <node id="11251501261" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5801929" lon="78.4448992"/>
+ <node id="11251501262" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5791531" lon="78.4437663"/>
+ <node id="11251501263" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5782131" lon="78.4433556"/>
+ <node id="11251501264" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5771260" lon="78.4429387"/>
+ <node id="11251501265" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5767531" lon="78.4429024"/>
+ <node id="11251501266" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5754541" lon="78.4427759"/>
+ <node id="11251501267" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5729989" lon="78.4425994"/>
+ <node id="11251501268" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5724371" lon="78.4425847"/>
+ <node id="11251501269" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5720501" lon="78.4425745"/>
+ <node id="11251501270" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5711611" lon="78.4432156"/>
+ <node id="11251501271" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5709203" lon="78.4433893"/>
+ <node id="11251501272" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5704824" lon="78.4437051"/>
+ <node id="11251501273" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5695729" lon="78.4443610"/>
+ <node id="11251501274" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5687425" lon="78.4442791"/>
+ <node id="11251501275" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5684489" lon="78.4442501"/>
+ <node id="11251501276" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5663700" lon="78.4439313"/>
+ <node id="11251501277" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5661258" lon="78.4438938"/>
+ <node id="11251501278" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5636953" lon="78.4436061"/>
+ <node id="11251501279" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5631129" lon="78.4435372"/>
+ <node id="11251501280" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5626271" lon="78.4434647"/>
+ <node id="11251501281" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5623245" lon="78.4434196"/>
+ <node id="11251501282" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5617801" lon="78.4433383"/>
+ <node id="11251501283" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5612824" lon="78.4432641"/>
+ <node id="11251501284" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5612995" lon="78.4434529"/>
+ <node id="11251501285" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5610892" lon="78.4440238"/>
+ <node id="11251501286" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5609635" lon="78.4443648"/>
+ <node id="11251501287" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5603704" lon="78.4459746"/>
+ <node id="11251501288" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5595939" lon="78.4484855"/>
+ <node id="11251501289" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5592627" lon="78.4493938"/>
+ <node id="11251501290" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5587442" lon="78.4504634"/>
+ <node id="11251501291" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5585779" lon="78.4508065"/>
+ <node id="11251501292" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5583619" lon="78.4512520"/>
+ <node id="11251501293" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5573612" lon="78.4535284"/>
+ <node id="11251501294" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5568946" lon="78.4547311"/>
+ <node id="11251501295" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5564805" lon="78.4559832"/>
+ <node id="11251501296" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5564450" lon="78.4560699"/>
+ <node id="11251501297" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5564002" lon="78.4561794"/>
+ <node id="11251501298" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5552156" lon="78.4584590"/>
+ <node id="11251501299" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5547971" lon="78.4591069"/>
+ <node id="11251501300" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5545349" lon="78.4595764"/>
+ <node id="11251501301" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5543921" lon="78.4598322"/>
+ <node id="11251501302" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5536473" lon="78.4612845"/>
+ <node id="11251501303" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5536225" lon="78.4613501"/>
+ <node id="11251501304" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5535398" lon="78.4616116"/>
+ <node id="11251501305" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5528192" lon="78.4632841"/>
+ <node id="11251501306" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5527785" lon="78.4634151"/>
+ <node id="11251501307" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5525183" lon="78.4642525"/>
+ <node id="11251501308" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5524796" lon="78.4643770"/>
+ <node id="11251501309" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5521617" lon="78.4654001"/>
+ <node id="11251501310" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5521205" lon="78.4655326"/>
+ <node id="11251501311" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5519994" lon="78.4656890"/>
+ <node id="11251501312" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5510494" lon="78.4669158"/>
+ <node id="11251501313" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5509572" lon="78.4671651"/>
+ <node id="11251501314" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5508413" lon="78.4674783"/>
+ <node id="11251501315" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5511085" lon="78.4675426"/>
+ <node id="11251501316" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5511256" lon="78.4676237"/>
+ <node id="11251501317" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5512288" lon="78.4681116"/>
+ <node id="11251501318" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5512553" lon="78.4681218"/>
+ <node id="11251501319" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513913" lon="78.4681736"/>
+ <node id="11251501320" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513479" lon="78.4683726"/>
+ <node id="11251501321" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513560" lon="78.4684069"/>
+ <node id="11251501322" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513907" lon="78.4685544"/>
+ <node id="11251501323" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5514237" lon="78.4686943"/>
+ <node id="11251501324" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5514352" lon="78.4687434"/>
+ <node id="11251501325" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515264" lon="78.4687875"/>
+ <node id="11251501326" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515168" lon="78.4688210"/>
+ <node id="11251501327" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515193" lon="78.4688711"/>
+ <node id="11251501328" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515218" lon="78.4689215"/>
+ <node id="11251501329" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515274" lon="78.4690481"/>
+ <node id="11251501330" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515337" lon="78.4691888"/>
+ <node id="11251501331" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515142" lon="78.4693197"/>
+ <node id="11251501332" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5514683" lon="78.4696286"/>
+ <node id="11251501333" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5514360" lon="78.4697217"/>
+ <node id="11251501334" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5514160" lon="78.4700498"/>
+ <node id="11251501335" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513785" lon="78.4701415"/>
+ <node id="11251501336" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5512928" lon="78.4706440"/>
+ <node id="11251501337" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513059" lon="78.4708020"/>
+ <node id="11251501338" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513559" lon="78.4710896"/>
+ <node id="11251501339" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513997" lon="78.4712228"/>
+ <node id="11251501340" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5514450" lon="78.4713292"/>
+ <node id="11251501341" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5515169" lon="78.4715583"/>
+ <node id="11251501342" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5516651" lon="78.4720303"/>
+ <node id="11251501343" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5516741" lon="78.4720588"/>
+ <node id="11251501344" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5518059" lon="78.4724788"/>
+ <node id="11251501345" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5516430" lon="78.4730887"/>
+ <node id="11251501346" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513980" lon="78.4740052"/>
+ <node id="11251501347" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513523" lon="78.4741274"/>
+ <node id="11251501348" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5512170" lon="78.4741267"/>
+ <node id="11251501349" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5503203" lon="78.4740126"/>
+ <node id="11251501350" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5502887" lon="78.4740085"/>
+ <node id="11251501351" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5502379" lon="78.4740021"/>
+ <node id="11251501352" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5501192" lon="78.4739660"/>
+ <node id="11251501353" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5501081" lon="78.4741125"/>
+ <node id="11251501354" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5499613" lon="78.4750538"/>
+ <node id="11251501355" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5499309" lon="78.4752320"/>
+ <node id="11251501356" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5499265" lon="78.4752575"/>
+ <node id="11251501357" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5495380" lon="78.4759715"/>
+ <node id="11251501358" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5494920" lon="78.4760568"/>
+ <node id="11251501359" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5494558" lon="78.4761241"/>
+ <node id="11251501360" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5493438" lon="78.4761394"/>
+ <node id="11251501361" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5493144" lon="78.4761434"/>
+ <node id="11251501362" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5492653" lon="78.4763216"/>
+ <node id="11251501363" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5492576" lon="78.4764077"/>
+ <node id="11251501364" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5492343" lon="78.4766680"/>
+ <node id="11251501365" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5493658" lon="78.4771735"/>
+ <node id="11251501366" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5494163" lon="78.4773674"/>
+ <node id="11251501367" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5495451" lon="78.4778623"/>
+ <node id="11251501368" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5501809" lon="78.4782126"/>
+ <node id="11251501369" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5505523" lon="78.4784172"/>
+ <node id="11251501370" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5508744" lon="78.4786169"/>
+ <node id="11251501371" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5513114" lon="78.4788879"/>
+ <node id="11251501372" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5521888" lon="78.4795073"/>
+ <node id="11251501373" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5522297" lon="78.4795362"/>
+ <node id="11251501374" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5530210" lon="78.4800661"/>
+ <node id="11251501375" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5530648" lon="78.4800954"/>
+ <node id="11251501376" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5537117" lon="78.4804813"/>
+ <node id="11251501377" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5539254" lon="78.4806088"/>
+ <node id="11251501378" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5542853" lon="78.4807423"/>
+ <node id="11251501379" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5544341" lon="78.4807783"/>
+ <node id="11251501380" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5549492" lon="78.4810211"/>
+ <node id="11251501381" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5549394" lon="78.4811964"/>
+ <node id="11251501382" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5557444" lon="78.4814292"/>
+ <node id="11251501383" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5558951" lon="78.4814728"/>
+ <node id="11251501384" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5559259" lon="78.4815141"/>
+ <node id="11251501385" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5562434" lon="78.4819407"/>
+ <node id="11251501386" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5562908" lon="78.4820044"/>
+ <node id="11251501387" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5563942" lon="78.4821639"/>
+ <node id="11251501388" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5564644" lon="78.4823733"/>
+ <node id="11251501389" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5566106" lon="78.4828844"/>
+ <node id="11251501390" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5566976" lon="78.4831889"/>
+ <node id="11251501391" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5569646" lon="78.4840473"/>
+ <node id="11251501392" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5570655" lon="78.4843718"/>
+ <node id="11251501393" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576382" lon="78.4855953"/>
+ <node id="11251501394" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5577015" lon="78.4857305"/>
+ <node id="11251501395" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5577657" lon="78.4859025"/>
+ <node id="11251501396" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5577761" lon="78.4861268"/>
+ <node id="11251501397" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5578147" lon="78.4866062"/>
+ <node id="11251501398" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5579008" lon="78.4876769"/>
+ <node id="11251501399" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5579172" lon="78.4878800"/>
+ <node id="11251501400" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5579101" lon="78.4880886"/>
+ <node id="11251501401" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5578228" lon="78.4882781"/>
+ <node id="11251501402" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576649" lon="78.4889183"/>
+ <node id="11251501403" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576343" lon="78.4894884"/>
+ <node id="11251501404" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576398" lon="78.4895878"/>
+ <node id="11251501405" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576410" lon="78.4897420"/>
+ <node id="11251501406" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576516" lon="78.4900363"/>
+ <node id="11251501407" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576591" lon="78.4902446"/>
+ <node id="11251501408" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576634" lon="78.4903666"/>
+ <node id="11251501409" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576706" lon="78.4905650"/>
+ <node id="11251501410" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576750" lon="78.4906897"/>
+ <node id="11251501411" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5576933" lon="78.4908704"/>
+ <node id="11251501412" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5578436" lon="78.4909300"/>
+ <node id="11251501413" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5585262" lon="78.4911216"/>
+ <node id="11251501414" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5586627" lon="78.4911661"/>
+ <node id="11251501415" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5587744" lon="78.4912124"/>
+ <node id="11251501416" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5592718" lon="78.4913368"/>
+ <node id="11251501417" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5594867" lon="78.4913905"/>
+ <node id="11251501418" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5595277" lon="78.4914008"/>
+ <node id="11251501419" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596958" lon="78.4914485"/>
+ <node id="11251501420" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596954" lon="78.4914744"/>
+ <node id="11251501421" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596582" lon="78.4915912"/>
+ <node id="11251501422" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596371" lon="78.4918283"/>
+ <node id="11251501423" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596478" lon="78.4919502"/>
+ <node id="11251501424" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596636" lon="78.4921290"/>
+ <node id="11251501425" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596741" lon="78.4922480"/>
+ <node id="11251501426" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596878" lon="78.4924033"/>
+ <node id="11251501427" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5596961" lon="78.4925356"/>
+ <node id="11251501428" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5597014" lon="78.4927072"/>
+ <node id="11251501429" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5597114" lon="78.4930285"/>
+ <node id="11251501430" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179" lat="17.5601674" lon="78.4939739"/>
+ <node id="11572542316" visible="true" version="1" changeset="146899509" timestamp="2024-01-31T11:11:32Z" user="mansoorkhankhan" uid="19574799" lat="17.5619418" lon="78.4434697"/>
+ <node id="12057072964" visible="true" version="1" changeset="154011944" timestamp="2024-07-16T11:56:56Z" user="manojnobi" uid="19376976" lat="17.5621382" lon="78.4422360"/>
+ <node id="12057179263" visible="true" version="1" changeset="154014278" timestamp="2024-07-16T12:53:07Z" user="manojnobi" uid="19376976" lat="17.5642902" lon="78.4436454"/>
+ <way id="355603932" visible="true" version="2" changeset="76195089" timestamp="2019-10-25T09:04:17Z" user="udaysree" uid="10400774">
+  <nd ref="3612027713"/>
+  <nd ref="3612027710"/>
+  <nd ref="3612027595"/>
+  <nd ref="3612027598"/>
+  <nd ref="3612027713"/>
+  <tag k="amenity" v="college"/>
+  <tag k="building" v="yes"/>
+  <tag k="name" v="Malla Reddy College Of Engineering For Women"/>
+ </way>
+ <way id="355639272" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:32Z" user="Rahuldhanraj" uid="2949569">
+  <nd ref="3612222590"/>
+  <nd ref="3612222697"/>
+  <nd ref="3612222696"/>
+  <nd ref="3612222589"/>
+  <nd ref="3612222590"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="355639305" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:33Z" user="Rahuldhanraj" uid="2949569">
+  <nd ref="3612222729"/>
+  <nd ref="3612222732"/>
+  <nd ref="3612222720"/>
+  <nd ref="3612222718"/>
+  <nd ref="3612222729"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="355639346" visible="true" version="1" changeset="32154216" timestamp="2015-06-23T07:04:35Z" user="Rahuldhanraj" uid="2949569">
+  <nd ref="3612222755"/>
+  <nd ref="3612222764"/>
+  <nd ref="3612222766"/>
+  <nd ref="3612222756"/>
+  <nd ref="3612222755"/>
+  <tag k="building" v="yes"/>
+ </way>
+ <way id="356439658" visible="true" version="3" changeset="146899509" timestamp="2024-01-31T11:11:32Z" user="mansoorkhankhan" uid="19574799">
+  <nd ref="3618945399"/>
+  <nd ref="3664722378"/>
+  <nd ref="3618944941"/>
+  <tag k="access" v="private"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="417458360" visible="true" version="8" changeset="141759626" timestamp="2023-09-26T07:02:32Z" user="adianand" uid="19438866">
+  <nd ref="7668957960"/>
+  <nd ref="7244061150"/>
+  <nd ref="7668957963"/>
+  <nd ref="4180194142"/>
+  <nd ref="7691603844"/>
+  <nd ref="7691603845"/>
+  <nd ref="4180194152"/>
+  <nd ref="7691603843"/>
+  <nd ref="7691603841"/>
+  <nd ref="7691603842"/>
+  <nd ref="11219319586"/>
+  <nd ref="4180194893"/>
+  <nd ref="7691603840"/>
+  <nd ref="11219319579"/>
+  <nd ref="4936178821"/>
+  <tag k="access" v="private"/>
+  <tag k="highway" v="service"/>
+ </way>
+ <way id="418055948" visible="true" version="10" changeset="154014278" timestamp="2024-07-16T12:53:07Z" user="manojnobi" uid="19376976">
+  <nd ref="2780909665"/>
+  <nd ref="4180195586"/>
+  <nd ref="7601778296"/>
+  <nd ref="4180195575"/>
+  <nd ref="4185045052"/>
+  <nd ref="7691771707"/>
+  <nd ref="4180194971"/>
+  <nd ref="7691603839"/>
+  <nd ref="7244059237"/>
+  <nd ref="7400469180"/>
+  <nd ref="12057179263"/>
+  <nd ref="7691903936"/>
+  <nd ref="7691771715"/>
+  <nd ref="7691771711"/>
+  <nd ref="4283645384"/>
+  <nd ref="7691771714"/>
+  <nd ref="4936178821"/>
+  <nd ref="2780909662"/>
+  <nd ref="4283645382"/>
+  <nd ref="11572542316"/>
+  <nd ref="2780909660"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="429238241" visible="true" version="3" changeset="154011944" timestamp="2024-07-16T11:56:56Z" user="manojnobi" uid="19376976">
+  <nd ref="4283645382"/>
+  <nd ref="4283645380"/>
+  <nd ref="4283645381"/>
+  <nd ref="7698509317"/>
+  <nd ref="7698509316"/>
+  <nd ref="12057072964"/>
+  <nd ref="2780909661"/>
+  <tag k="highway" v="residential"/>
+ </way>
+ <way id="1214383012" visible="true" version="1" changeset="142359157" timestamp="2023-10-09T17:15:37Z" user="ika-chan!" uid="4763179">
+  <nd ref="6636591789"/>
+  <nd ref="11251501430"/>
+  <nd ref="11251501429"/>
+  <nd ref="11251501428"/>
+  <nd ref="11251501427"/>
+  <nd ref="11251501426"/>
+  <nd ref="11251501425"/>
+  <nd ref="11251501424"/>
+  <nd ref="11251501423"/>
+  <nd ref="11251501422"/>
+  <nd ref="11251501421"/>
+  <nd ref="11251501420"/>
+  <nd ref="11251501419"/>
+  <nd ref="11251501418"/>
+  <nd ref="11251501417"/>
+  <nd ref="11251501416"/>
+  <nd ref="11251501415"/>
+  <nd ref="11251501414"/>
+  <nd ref="11251501413"/>
+  <nd ref="11251501412"/>
+  <nd ref="11251501411"/>
+  <nd ref="11251501410"/>
+  <nd ref="11251501409"/>
+  <nd ref="11251501408"/>
+  <nd ref="11251501407"/>
+  <nd ref="11251501406"/>
+  <nd ref="11251501405"/>
+  <nd ref="11251501404"/>
+  <nd ref="11251501403"/>
+  <nd ref="11251501402"/>
+  <nd ref="11251501401"/>
+  <nd ref="11251501400"/>
+  <nd ref="11251501399"/>
+  <nd ref="11251501398"/>
+  <nd ref="11251501397"/>
+  <nd ref="11251501396"/>
+  <nd ref="11251501395"/>
+  <nd ref="11251501394"/>
+  <nd ref="11251501393"/>
+  <nd ref="11251501392"/>
+  <nd ref="11251501391"/>
+  <nd ref="11251501390"/>
+  <nd ref="11251501389"/>
+  <nd ref="11251501388"/>
+  <nd ref="11251501387"/>
+  <nd ref="11251501386"/>
+  <nd ref="11251501385"/>
+  <nd ref="11251501384"/>
+  <nd ref="11251501383"/>
+  <nd ref="11251501382"/>
+  <nd ref="11251501381"/>
+  <nd ref="11251501380"/>
+  <nd ref="11251501379"/>
+  <nd ref="11251501378"/>
+  <nd ref="11251501377"/>
+  <nd ref="11251501376"/>
+  <nd ref="11251501375"/>
+  <nd ref="11251501374"/>
+  <nd ref="11251501373"/>
+  <nd ref="11251501372"/>
+  <nd ref="11251501371"/>
+  <nd ref="11251501370"/>
+  <nd ref="11251501369"/>
+  <nd ref="11251501368"/>
+  <nd ref="11251501367"/>
+  <nd ref="11251501366"/>
+  <nd ref="11251501365"/>
+  <nd ref="11251501364"/>
+  <nd ref="11251501363"/>
+  <nd ref="11251501362"/>
+  <nd ref="11251501361"/>
+  <nd ref="11251501360"/>
+  <nd ref="11251501359"/>
+  <nd ref="11251501358"/>
+  <nd ref="11251501357"/>
+  <nd ref="11251501356"/>
+  <nd ref="11251501355"/>
+  <nd ref="11251501354"/>
+  <nd ref="11251501353"/>
+  <nd ref="11251501352"/>
+  <nd ref="11251501351"/>
+  <nd ref="11251501350"/>
+  <nd ref="11251501349"/>
+  <nd ref="11251501348"/>
+  <nd ref="11251501347"/>
+  <nd ref="11251501346"/>
+  <nd ref="11251501345"/>
+  <nd ref="11251501344"/>
+  <nd ref="11251501343"/>
+  <nd ref="11251501342"/>
+  <nd ref="11251501341"/>
+  <nd ref="11251501340"/>
+  <nd ref="11251501339"/>
+  <nd ref="11251501338"/>
+  <nd ref="11251501337"/>
+  <nd ref="11251501336"/>
+  <nd ref="11251501335"/>
+  <nd ref="11251501334"/>
+  <nd ref="11251501333"/>
+  <nd ref="11251501332"/>
+  <nd ref="11251501331"/>
+  <nd ref="11251501330"/>
+  <nd ref="11251501329"/>
+  <nd ref="11251501328"/>
+  <nd ref="11251501327"/>
+  <nd ref="11251501326"/>
+  <nd ref="11251501325"/>
+  <nd ref="11251501324"/>
+  <nd ref="11251501323"/>
+  <nd ref="11251501322"/>
+  <nd ref="11251501321"/>
+  <nd ref="11251501320"/>
+  <nd ref="11251501319"/>
+  <nd ref="11251501318"/>
+  <nd ref="11251501317"/>
+  <nd ref="11251501316"/>
+  <nd ref="11251501315"/>
+  <nd ref="11251501314"/>
+  <nd ref="11251501313"/>
+  <nd ref="11251501312"/>
+  <nd ref="11251501311"/>
+  <nd ref="11251501310"/>
+  <nd ref="11251501309"/>
+  <nd ref="11251501308"/>
+  <nd ref="11251501307"/>
+  <nd ref="11251501306"/>
+  <nd ref="11251501305"/>
+  <nd ref="11251501304"/>
+  <nd ref="11251501303"/>
+  <nd ref="11251501302"/>
+  <nd ref="11251501301"/>
+  <nd ref="11251501300"/>
+  <nd ref="11251501299"/>
+  <nd ref="11251501298"/>
+  <nd ref="11251501297"/>
+  <nd ref="11251501296"/>
+  <nd ref="11251501295"/>
+  <nd ref="11251501294"/>
+  <nd ref="11251501293"/>
+  <nd ref="11251501292"/>
+  <nd ref="11251501291"/>
+  <nd ref="11251501290"/>
+  <nd ref="11251501289"/>
+  <nd ref="11251501288"/>
+  <nd ref="11251501287"/>
+  <nd ref="11251501286"/>
+  <nd ref="11251501285"/>
+  <nd ref="11251501284"/>
+  <nd ref="11251501283"/>
+  <nd ref="11251501282"/>
+  <nd ref="11251501281"/>
+  <nd ref="11251501280"/>
+  <nd ref="11251501279"/>
+  <nd ref="11251501278"/>
+  <nd ref="11251501277"/>
+  <nd ref="11251501276"/>
+  <nd ref="11251501275"/>
+  <nd ref="11251501274"/>
+  <nd ref="11251501273"/>
+  <nd ref="11251501272"/>
+  <nd ref="11251501271"/>
+  <nd ref="11251501270"/>
+  <nd ref="11251501269"/>
+  <nd ref="11251501268"/>
+  <nd ref="11251501267"/>
+  <nd ref="11251501266"/>
+  <nd ref="11251501265"/>
+  <nd ref="11251501264"/>
+  <nd ref="11251501263"/>
+  <nd ref="11251501262"/>
+  <nd ref="11251501261"/>
+  <nd ref="11251501260"/>
+  <nd ref="11251501259"/>
+  <nd ref="11251501258"/>
+  <nd ref="11251501257"/>
+  <nd ref="11251501256"/>
+  <nd ref="11251501255"/>
+  <nd ref="11251501254"/>
+  <nd ref="11251501253"/>
+  <nd ref="11251501252"/>
+  <nd ref="11251501251"/>
+  <nd ref="11251501250"/>
+  <nd ref="11251501249"/>
+  <nd ref="11251501248"/>
+  <nd ref="11251501247"/>
+  <nd ref="11251501246"/>
+  <nd ref="11251501245"/>
+  <nd ref="11251501244"/>
+  <nd ref="11251501243"/>
+  <nd ref="11251501242"/>
+  <nd ref="11251501241"/>
+  <nd ref="11251501240"/>
+  <nd ref="11251501239"/>
+  <nd ref="11251501238"/>
+  <nd ref="11251501237"/>
+  <nd ref="11251501236"/>
+  <nd ref="11251501235"/>
+  <nd ref="11251501234"/>
+  <nd ref="11251501233"/>
+  <nd ref="11251501232"/>
+  <nd ref="11251501231"/>
+  <nd ref="11251501230"/>
+  <nd ref="11251501229"/>
+  <nd ref="11251501228"/>
+  <nd ref="11251501227"/>
+  <nd ref="11251501226"/>
+  <nd ref="11251501225"/>
+  <nd ref="11251501224"/>
+  <nd ref="11251501223"/>
+  <nd ref="11251501222"/>
+  <nd ref="11251501221"/>
+  <nd ref="11251501220"/>
+  <nd ref="11251501219"/>
+  <nd ref="11251501218"/>
+  <nd ref="11251501217"/>
+  <nd ref="11251501216"/>
+  <nd ref="11251501215"/>
+  <nd ref="11251501214"/>
+  <nd ref="11251501213"/>
+  <nd ref="11251501212"/>
+  <nd ref="11251501211"/>
+  <nd ref="11251501210"/>
+  <nd ref="11251501209"/>
+  <nd ref="11251501208"/>
+  <nd ref="11251501207"/>
+  <nd ref="11251501206"/>
+  <nd ref="11251501205"/>
+  <nd ref="11251501204"/>
+  <nd ref="11251501203"/>
+  <nd ref="11251501202"/>
+  <nd ref="11251501201"/>
+  <nd ref="11251501200"/>
+  <nd ref="11251501199"/>
+  <nd ref="11251501198"/>
+  <nd ref="11251501197"/>
+  <nd ref="11251501196"/>
+  <nd ref="11251501195"/>
+  <nd ref="11251501194"/>
+  <nd ref="11251501193"/>
+  <nd ref="11251501192"/>
+  <nd ref="11251501191"/>
+  <nd ref="11251501190"/>
+  <nd ref="11251501189"/>
+  <nd ref="11251501188"/>
+  <nd ref="11251501187"/>
+  <nd ref="11251501186"/>
+  <nd ref="11251501185"/>
+  <nd ref="11251501184"/>
+  <nd ref="11251501183"/>
+  <nd ref="11251501182"/>
+  <nd ref="11251501181"/>
+  <nd ref="11251501180"/>
+  <nd ref="11251501179"/>
+  <nd ref="11251501178"/>
+  <nd ref="11251501177"/>
+  <nd ref="11251501176"/>
+  <nd ref="11251501175"/>
+  <nd ref="11251501174"/>
+  <nd ref="11251501173"/>
+  <nd ref="11251501172"/>
+  <nd ref="11251501171"/>
+  <nd ref="11251501170"/>
+  <nd ref="11251501169"/>
+  <nd ref="11251501168"/>
+  <nd ref="11251501167"/>
+  <nd ref="11251501166"/>
+  <nd ref="11251501165"/>
+  <nd ref="11251501164"/>
+  <nd ref="11251501163"/>
+  <nd ref="11251501162"/>
+  <nd ref="11251501161"/>
+  <nd ref="11251501160"/>
+  <nd ref="11251501159"/>
+  <nd ref="11251501158"/>
+  <nd ref="11251501157"/>
+  <nd ref="11251501156"/>
+  <nd ref="11251501155"/>
+  <nd ref="11251501154"/>
+  <nd ref="11251501153"/>
+  <nd ref="11251501152"/>
+  <nd ref="11251501151"/>
+  <nd ref="11251501150"/>
+  <nd ref="11251501149"/>
+  <nd ref="11251501148"/>
+  <nd ref="11251501147"/>
+  <nd ref="11251501146"/>
+  <nd ref="11251501145"/>
+  <nd ref="11251501144"/>
+  <nd ref="11251501143"/>
+  <nd ref="11251501142"/>
+  <nd ref="11251501141"/>
+  <nd ref="11251501140"/>
+  <nd ref="11251501139"/>
+  <nd ref="11251501138"/>
+  <nd ref="11251501137"/>
+  <nd ref="11251501136"/>
+  <nd ref="11251501135"/>
+  <nd ref="11251501134"/>
+  <nd ref="11251501133"/>
+  <nd ref="11251501132"/>
+  <nd ref="11251501131"/>
+  <nd ref="11251501130"/>
+  <nd ref="11251501129"/>
+  <nd ref="11251501128"/>
+  <nd ref="11251501127"/>
+  <nd ref="11251501126"/>
+  <nd ref="11251501125"/>
+  <nd ref="11251501124"/>
+  <nd ref="11251501123"/>
+  <nd ref="11251501122"/>
+  <nd ref="11251501121"/>
+  <nd ref="11251501120"/>
+  <nd ref="11251501119"/>
+  <nd ref="11251501118"/>
+  <nd ref="11251501117"/>
+  <nd ref="11251501116"/>
+  <nd ref="11251501115"/>
+  <nd ref="11251501114"/>
+  <nd ref="11251501113"/>
+  <nd ref="11251501112"/>
+  <nd ref="11251501111"/>
+  <nd ref="11251501110"/>
+  <nd ref="11251501109"/>
+  <nd ref="11251501108"/>
+  <nd ref="11251501107"/>
+  <nd ref="11251501106"/>
+  <nd ref="11251501105"/>
+  <nd ref="11251501104"/>
+  <nd ref="11251501103"/>
+  <nd ref="11251501102"/>
+  <nd ref="11251501101"/>
+  <nd ref="11251501100"/>
+  <nd ref="11251501099"/>
+  <nd ref="11251501098"/>
+  <nd ref="11251501097"/>
+  <nd ref="11251501096"/>
+  <nd ref="11251501095"/>
+  <nd ref="11251501094"/>
+  <nd ref="11251501093"/>
+  <nd ref="11251501092"/>
+  <nd ref="11251501091"/>
+  <nd ref="11251501090"/>
+  <nd ref="11251501089"/>
+  <nd ref="11251501088"/>
+  <nd ref="11251501087"/>
+  <nd ref="11251501086"/>
+  <nd ref="11251501085"/>
+  <nd ref="11251501084"/>
+  <nd ref="11251501083"/>
+  <nd ref="11251501082"/>
+  <nd ref="11251501081"/>
+  <nd ref="11251501080"/>
+  <nd ref="11251501079"/>
+  <nd ref="11251501078"/>
+  <nd ref="11251501077"/>
+  <nd ref="11251501076"/>
+  <nd ref="11251501075"/>
+  <nd ref="11251501074"/>
+  <nd ref="11251501073"/>
+  <nd ref="11251501072"/>
+  <nd ref="11251501071"/>
+  <nd ref="11251501070"/>
+  <nd ref="11251501069"/>
+  <nd ref="11251501068"/>
+  <nd ref="11251501067"/>
+  <nd ref="11251501066"/>
+  <nd ref="11251501065"/>
+  <nd ref="11251501064"/>
+  <nd ref="11251501063"/>
+  <nd ref="11251501062"/>
+  <nd ref="11251501061"/>
+  <nd ref="11251501060"/>
+  <nd ref="11251501059"/>
+  <nd ref="11251501058"/>
+  <nd ref="11251501057"/>
+  <nd ref="11251501056"/>
+  <nd ref="11251501055"/>
+  <nd ref="11251501054"/>
+  <nd ref="11251501053"/>
+  <nd ref="11251501052"/>
+  <nd ref="11251501051"/>
+  <nd ref="11251501050"/>
+  <nd ref="11251501049"/>
+  <nd ref="11251501048"/>
+  <nd ref="11251501047"/>
+  <nd ref="11251501046"/>
+  <nd ref="11251501045"/>
+  <nd ref="11251501044"/>
+  <nd ref="11251501043"/>
+  <nd ref="11251501042"/>
+  <nd ref="11251501041"/>
+  <nd ref="11251501040"/>
+  <nd ref="11251501039"/>
+  <nd ref="11251501038"/>
+  <nd ref="11251501037"/>
+  <nd ref="11251501036"/>
+  <nd ref="11251501035"/>
+  <nd ref="11251501034"/>
+  <nd ref="11251501033"/>
+  <nd ref="11251501032"/>
+  <nd ref="11251501031"/>
+  <nd ref="11251501030"/>
+  <nd ref="11251501029"/>
+  <nd ref="11251501028"/>
+  <nd ref="11251501027"/>
+  <nd ref="11251501026"/>
+  <nd ref="11251501025"/>
+  <nd ref="11251501024"/>
+  <nd ref="11251501023"/>
+  <nd ref="11251501022"/>
+  <nd ref="11251501021"/>
+  <nd ref="11251501020"/>
+  <nd ref="11251501019"/>
+  <nd ref="11251501018"/>
+  <nd ref="11251501017"/>
+  <nd ref="11251501016"/>
+  <nd ref="11251501015"/>
+  <nd ref="11251501014"/>
+  <nd ref="11251501013"/>
+  <nd ref="11251501012"/>
+  <nd ref="11251501011"/>
+  <nd ref="11251501010"/>
+  <nd ref="11251501009"/>
+  <nd ref="11251501008"/>
+  <nd ref="11251501007"/>
+  <nd ref="11251501006"/>
+  <nd ref="11251501005"/>
+  <nd ref="11251501004"/>
+  <nd ref="11251501003"/>
+  <nd ref="11251501002"/>
+  <nd ref="11251501001"/>
+  <nd ref="11251501000"/>
+  <nd ref="11251500999"/>
+  <nd ref="11251500998"/>
+  <nd ref="11251500997"/>
+  <nd ref="11251500996"/>
+  <nd ref="11251500995"/>
+  <nd ref="11251500994"/>
+  <nd ref="11251500993"/>
+  <nd ref="11251500992"/>
+  <nd ref="11251500991"/>
+  <nd ref="11251500990"/>
+  <nd ref="11251500989"/>
+  <nd ref="11251500988"/>
+  <nd ref="11251500987"/>
+  <nd ref="11251500986"/>
+  <nd ref="11251500985"/>
+  <nd ref="11251500984"/>
+  <nd ref="11251500983"/>
+  <nd ref="11251500982"/>
+  <nd ref="11251500981"/>
+  <nd ref="11251500980"/>
+  <nd ref="11251500979"/>
+  <nd ref="11251500978"/>
+  <nd ref="11251500977"/>
+  <nd ref="11251500976"/>
+  <nd ref="11251500975"/>
+  <nd ref="11251500974"/>
+  <nd ref="11251500973"/>
+  <nd ref="11251500972"/>
+  <nd ref="11251500971"/>
+  <nd ref="11251500970"/>
+  <nd ref="11251500969"/>
+  <nd ref="11251500968"/>
+  <nd ref="11251500967"/>
+  <nd ref="11251500966"/>
+  <nd ref="11251500965"/>
+  <nd ref="11251500964"/>
+  <nd ref="11251500963"/>
+  <nd ref="11251500962"/>
+  <nd ref="11251500961"/>
+  <nd ref="11251500960"/>
+  <nd ref="11251500959"/>
+  <nd ref="11251500958"/>
+  <nd ref="11251500957"/>
+  <nd ref="11251500956"/>
+  <nd ref="11251500955"/>
+  <nd ref="11251500954"/>
+  <nd ref="11251500953"/>
+  <nd ref="11251500952"/>
+  <nd ref="11251500951"/>
+  <nd ref="11251500950"/>
+  <nd ref="11251500949"/>
+  <nd ref="11251500948"/>
+  <nd ref="11251500947"/>
+  <nd ref="11251500946"/>
+  <nd ref="11251500945"/>
+  <nd ref="11251500944"/>
+  <nd ref="11251500943"/>
+  <nd ref="11251500942"/>
+  <nd ref="11251500941"/>
+  <nd ref="11251500940"/>
+  <nd ref="11251500939"/>
+  <nd ref="11251500938"/>
+  <nd ref="11251500937"/>
+  <nd ref="11251500936"/>
+  <nd ref="11251500935"/>
+  <nd ref="11251500934"/>
+  <nd ref="11251500933"/>
+  <nd ref="11251500932"/>
+  <nd ref="11251500931"/>
+  <nd ref="11251500930"/>
+  <nd ref="11251500929"/>
+  <nd ref="11251500928"/>
+  <nd ref="11251500927"/>
+  <nd ref="11251500926"/>
+  <nd ref="11251500925"/>
+  <nd ref="11251500924"/>
+  <nd ref="11251500923"/>
+  <nd ref="11251500922"/>
+  <nd ref="11251500921"/>
+  <nd ref="11251500920"/>
+  <nd ref="11251500919"/>
+  <nd ref="11251500918"/>
+  <nd ref="11251500917"/>
+  <nd ref="11251500916"/>
+  <nd ref="11251500915"/>
+  <nd ref="11251500914"/>
+  <nd ref="11251500913"/>
+  <nd ref="11251500912"/>
+  <nd ref="11251500911"/>
+  <nd ref="11251500910"/>
+  <nd ref="11251500909"/>
+  <nd ref="11251500908"/>
+  <nd ref="11251500907"/>
+  <nd ref="11251500906"/>
+  <nd ref="11251500905"/>
+  <nd ref="11251500904"/>
+  <nd ref="11251500903"/>
+  <nd ref="11251500902"/>
+  <nd ref="11251500901"/>
+  <nd ref="11251500900"/>
+  <nd ref="11251500899"/>
+  <nd ref="11251500898"/>
+  <nd ref="11251500897"/>
+  <nd ref="11251500896"/>
+  <nd ref="11251500895"/>
+  <nd ref="11251500894"/>
+  <nd ref="11251500893"/>
+  <nd ref="11251500892"/>
+  <nd ref="11251500891"/>
+  <nd ref="11251500890"/>
+  <nd ref="11251500889"/>
+  <nd ref="11251500888"/>
+  <nd ref="11251500887"/>
+  <nd ref="11251500886"/>
+  <nd ref="11251500885"/>
+  <nd ref="11251500884"/>
+  <nd ref="11251500883"/>
+  <nd ref="11251500882"/>
+  <nd ref="11251500881"/>
+  <nd ref="11251500880"/>
+  <nd ref="11251500879"/>
+  <nd ref="11251500878"/>
+  <nd ref="11251500877"/>
+  <nd ref="11251500876"/>
+  <nd ref="11251500875"/>
+  <nd ref="11251500874"/>
+  <nd ref="11251500873"/>
+  <nd ref="11251500872"/>
+  <nd ref="11251500871"/>
+  <nd ref="11251500870"/>
+  <nd ref="11251500869"/>
+  <nd ref="11251500868"/>
+  <nd ref="11251500867"/>
+  <nd ref="11251500866"/>
+  <nd ref="11251500865"/>
+  <nd ref="11251500864"/>
+  <nd ref="11251500863"/>
+  <nd ref="11251500862"/>
+  <nd ref="11251500861"/>
+  <nd ref="11251500860"/>
+  <nd ref="11251500859"/>
+  <nd ref="11251500858"/>
+  <nd ref="11251500857"/>
+  <nd ref="11251500856"/>
+  <nd ref="11251500855"/>
+  <nd ref="11251500854"/>
+  <nd ref="11251500853"/>
+  <nd ref="11251500852"/>
+  <nd ref="11251500851"/>
+  <nd ref="11251500850"/>
+  <nd ref="11251500849"/>
+  <nd ref="11251500848"/>
+  <nd ref="11251500847"/>
+  <nd ref="11251500846"/>
+  <nd ref="11251500845"/>
+  <nd ref="11251500844"/>
+  <nd ref="11251500843"/>
+  <nd ref="11251500842"/>
+  <nd ref="11251500841"/>
+  <nd ref="11251500840"/>
+  <nd ref="11251500839"/>
+  <nd ref="11251500838"/>
+  <nd ref="11251500837"/>
+  <nd ref="11251500836"/>
+  <nd ref="11251500835"/>
+  <nd ref="11251500834"/>
+  <nd ref="11251500833"/>
+  <nd ref="11251500832"/>
+  <nd ref="11251500831"/>
+  <nd ref="11251500830"/>
+  <nd ref="11251500829"/>
+  <nd ref="11251500828"/>
+  <nd ref="11251500827"/>
+  <nd ref="11251500826"/>
+  <nd ref="11251500825"/>
+  <nd ref="11251500824"/>
+  <nd ref="11251500823"/>
+  <nd ref="11251500822"/>
+  <nd ref="11251500821"/>
+  <nd ref="11251500820"/>
+  <nd ref="11251500819"/>
+  <nd ref="11251500818"/>
+  <nd ref="11251500817"/>
+  <nd ref="11251500816"/>
+  <nd ref="11251500815"/>
+  <nd ref="11251500814"/>
+  <nd ref="11251500813"/>
+  <nd ref="11251500812"/>
+  <nd ref="11251500811"/>
+  <nd ref="11251500810"/>
+  <nd ref="11251500809"/>
+  <nd ref="11251500808"/>
+  <nd ref="11251500807"/>
+  <nd ref="11251500806"/>
+  <nd ref="11251500805"/>
+  <nd ref="11251500804"/>
+  <nd ref="11251500803"/>
+  <nd ref="11251500802"/>
+  <nd ref="11251500801"/>
+  <nd ref="11251500800"/>
+  <nd ref="11251500799"/>
+  <nd ref="11251500798"/>
+  <nd ref="11251500797"/>
+  <nd ref="11251500796"/>
+  <nd ref="11251500795"/>
+  <nd ref="11251500794"/>
+  <nd ref="11251500793"/>
+  <nd ref="11251500792"/>
+  <nd ref="11251500791"/>
+  <nd ref="11251500790"/>
+  <nd ref="11251500789"/>
+  <nd ref="11251500788"/>
+  <nd ref="11251500787"/>
+  <nd ref="11251500786"/>
+  <nd ref="11251500785"/>
+  <nd ref="11251500784"/>
+  <nd ref="11251500783"/>
+  <nd ref="11251500782"/>
+  <nd ref="11251500781"/>
+  <nd ref="11251500780"/>
+  <nd ref="11251500779"/>
+  <nd ref="6599530777"/>
+  <tag k="admin_level" v="6"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="source" v="Government Of Telangana (2023-10-09, GODL, https://data.telangana.gov.in/telangana-district-and-mandal-shape-files)"/>
+ </way>
+ <relation id="7664883" visible="true" version="50" changeset="153753884" timestamp="2024-07-09T17:32:49Z" user="Heinz_V" uid="91490">
+  <member type="way" ref="706465068" role="outer"/>
+  <member type="way" ref="706465066" role="outer"/>
+  <member type="way" ref="706438586" role="outer"/>
+  <member type="way" ref="706335504" role="outer"/>
+  <member type="way" ref="706437822" role="outer"/>
+  <member type="way" ref="706335494" role="outer"/>
+  <member type="way" ref="706437823" role="outer"/>
+  <member type="way" ref="706439332" role="outer"/>
+  <member type="way" ref="706442320" role="outer"/>
+  <member type="way" ref="706335497" role="outer"/>
+  <member type="way" ref="706442324" role="outer"/>
+  <member type="way" ref="706347002" role="outer"/>
+  <member type="way" ref="706347003" role="outer"/>
+  <member type="way" ref="1214383013" role="outer"/>
+  <member type="way" ref="702781308" role="outer"/>
+  <member type="way" ref="706291110" role="outer"/>
+  <member type="way" ref="702621582" role="outer"/>
+  <member type="way" ref="706288859" role="outer"/>
+  <member type="way" ref="702781065" role="outer"/>
+  <member type="way" ref="533712416" role="outer"/>
+  <member type="way" ref="706287149" role="outer"/>
+  <member type="way" ref="757398930" role="outer"/>
+  <member type="way" ref="1214379167" role="outer"/>
+  <member type="way" ref="1214379168" role="outer"/>
+  <member type="way" ref="1214379169" role="outer"/>
+  <member type="way" ref="706287172" role="outer"/>
+  <member type="way" ref="706343589" role="outer"/>
+  <member type="way" ref="706206168" role="outer"/>
+  <member type="way" ref="706344554" role="outer"/>
+  <member type="way" ref="706339284" role="outer"/>
+  <member type="way" ref="706987290" role="outer"/>
+  <member type="way" ref="706337446" role="outer"/>
+  <member type="node" ref="2929579785" role="admin_centre"/>
+  <member type="relation" ref="9821960" role="subarea"/>
+  <member type="relation" ref="9821936" role="subarea"/>
+  <member type="relation" ref="9822259" role="subarea"/>
+  <member type="relation" ref="9821561" role="subarea"/>
+  <member type="relation" ref="9822224" role="subarea"/>
+  <member type="relation" ref="9822008" role="subarea"/>
+  <member type="relation" ref="9822222" role="subarea"/>
+  <member type="relation" ref="9822248" role="subarea"/>
+  <member type="relation" ref="9822017" role="subarea"/>
+  <member type="relation" ref="9821551" role="subarea"/>
+  <member type="relation" ref="9822079" role="subarea"/>
+  <member type="relation" ref="10445930" role="subarea"/>
+  <member type="relation" ref="9821946" role="subarea"/>
+  <member type="relation" ref="9821538" role="subarea"/>
+  <member type="relation" ref="9822045" role="subarea"/>
+  <tag k="admin_level" v="5"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="Medchal–Malkajgiri"/>
+  <tag k="name:te" v="మేడ్చల్-మల్కాజ్‌గిరి"/>
+  <tag k="official_name" v="Medchal–Malkajgiri District"/>
+  <tag k="source" v="Government Of Telangana (2023-10-09, GODL, https://data.telangana.gov.in/telangana-district-and-mandal-shape-files)"/>
+  <tag k="type" v="boundary"/>
+  <tag k="wikidata" v="Q27614841"/>
+  <tag k="wikipedia" v="en:Medchal–Malkajgiri District"/>
+ </relation>
+ <relation id="9821551" visible="true" version="8" changeset="150132573" timestamp="2024-04-17T14:25:45Z" user="tyler_expedia" uid="12379599">
+  <member type="way" ref="706291112" role="outer"/>
+  <member type="way" ref="1214383012" role="outer"/>
+  <member type="way" ref="702781065" role="outer"/>
+  <member type="way" ref="533712416" role="outer"/>
+  <member type="way" ref="706287149" role="outer"/>
+  <member type="node" ref="571170940" role="admin_centre"/>
+  <tag k="admin_level" v="6"/>
+  <tag k="alt_name:ur" v="میڈچل تحصیل"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="Medchal mandal"/>
+  <tag k="name:ur" v="میڑچل تحصیل"/>
+  <tag k="type" v="boundary"/>
+  <tag k="wikidata" v="Q59125870"/>
+ </relation>
+ <relation id="9821561" visible="true" version="10" changeset="153418326" timestamp="2024-07-01T15:45:46Z" user="DaxServer" uid="2815653">
+  <member type="node" ref="4424655822" role="admin_centre"/>
+  <member type="way" ref="1214383012" role="outer"/>
+  <member type="way" ref="706288859" role="outer"/>
+  <member type="way" ref="702621582" role="outer"/>
+  <member type="way" ref="706329496" role="outer"/>
+  <member type="way" ref="706291113" role="outer"/>
+  <member type="way" ref="706331335" role="outer"/>
+  <member type="way" ref="710643437" role="outer"/>
+  <tag k="admin_level" v="6"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="name" v="Dundigal mandal"/>
+  <tag k="official_name" v="Dundigal Gandimaisamma mandal"/>
+  <tag k="type" v="boundary"/>
+  <tag k="wikidata" v="Q59127085"/>
+  <tag k="wikipedia" v="te:దుండిగల్ గండిమైసమ్మ మండలం"/>
+ </relation>
+</osm>

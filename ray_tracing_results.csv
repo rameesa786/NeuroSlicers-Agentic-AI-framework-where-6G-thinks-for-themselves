@@ -1,0 +1,16 @@
+RX_ID,X,Y,Z,SNR_dB,RX_Power_dBm,CQI,LOS,User_Request,Request_Label
+1,-63.36,-57.96,1.50,27.18,-65.81,14,0,I need to send text messages and use messaging apps,eMBB
+2,-18.82,-54.06,1.50,37.63,-55.36,15,0,I want to watch 4K video,eMBB
+3,-65.37,-19.82,1.50,31.14,-61.85,15,0,I need instant alerts for life-threatening patient conditions,URLLC
+4,-9.36,-66.21,1.50,34.20,-58.79,15,0,I need reliable connectivity for implanted medical devices,URLLC
+5,-25.94,13.66,1.50,44.95,-48.04,15,0,I need my autonomous vehicle to communicate in real time,URLLC
+6,20.19,-56.31,1.50,37.08,-55.91,15,0,I need to synchronize multiple robots on a factory floor,URLLC
+7,-31.89,20.65,1.50,40.21,-52.78,15,0,I want to stream a live sports event in HD,eMBB
+8,-23.87,42.00,1.50,35.12,-57.87,15,0,I need AI-based video analytics,eMBB
+9,-22.90,-20.28,1.50,50.12,-42.87,15,0,I need instant alerts for life-threatening patient conditions,URLLC
+10,17.98,-33.51,1.50,48.23,-44.76,15,0,I need immediate machine shutdown capability for safety incidents,URLLC
+11,-42.06,-52.05,1.50,33.18,-59.81,15,0,I want to use holographic communication,eMBB
+12,-47.74,-11.72,1.50,37.89,-55.10,15,0,I want to read news articles online,eMBB
+13,-25.40,34.10,1.50,37.54,-55.45,15,0,I want to update my social media status,eMBB
+14,-40.53,3.07,1.50,40.51,-52.48,15,0,I need vehicle-to-vehicle collision avoidance systems,URLLC
+15,-38.62,-37.17,1.50,37.88,-55.11,15,0,I need to synchronize distributed financial ledgers instantly,URLLC

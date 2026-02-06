@@ -1,0 +1,16 @@
+User ID,Request,Ground Truth,Predicted Slice,Match,CQI,Bandwidth (MHz),Rate (Mbps),Latency (ms)
+1,I need to send text messages and use messaging apps,eMBB,EMBB,True,14,7,59.92,5.0
+2,I want to watch 4K video,eMBB,EMBB,True,15,7,59.92,5.0
+3,I need instant alerts for life-threatening patient conditions,URLLC,URLLC,True,15,7,59.92,5.0
+4,I need reliable connectivity for implanted medical devices,URLLC,URLLC,True,15,7,59.92,5.0
+5,I need my autonomous vehicle to communicate in real time,URLLC,URLLC,True,15,7,59.92,5.0
+6,I need to synchronize multiple robots on a factory floor,URLLC,eMBB,False,15,15,302.25,50.0
+7,I want to stream a live sports event in HD,eMBB,EMBB,True,15,7,59.92,5.0
+8,I need AI-based video analytics,eMBB,EMBB,True,15,7,59.92,5.0
+9,I need instant alerts for life-threatening patient conditions,URLLC,URLLC,True,15,7,59.92,5.0
+10,I need immediate machine shutdown capability for safety incidents,URLLC,eMBB,False,15,15,302.25,50.0
+11,I want to use holographic communication,eMBB,EMBB,True,15,7,59.92,5.0
+12,I want to read news articles online,eMBB,EMBB,True,15,7,59.92,5.0
+13,I want to update my social media status,eMBB,EMBB,True,15,7,59.92,5.0
+14,I need vehicle-to-vehicle collision avoidance systems,URLLC,URLLC,True,15,7,59.92,5.0
+15,I need to synchronize distributed financial ledgers instantly,URLLC,eMBB,False,15,15,302.25,50.0
